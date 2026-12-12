@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-27T20:04:22.601493+00:00",
+  "last_checked_utc": "2026-12-12T10:06:39.730111+00:00",
   "complete_weeks": [
     {
       "date": "2026-01-02",
@@ -188,9 +188,17 @@
     {
       "date": "2026-11-27",
       "edition_id": 7532
+    },
+    {
+      "date": "2026-12-04",
+      "edition_id": 7541
+    },
+    {
+      "date": "2026-12-11",
+      "edition_id": 7559
     }
   ],
   "incomplete_weeks": [],
-  "unique_tracks": 134,
-  "total_editions_found": 47
+  "unique_tracks": 137,
+  "total_editions_found": 49
 }
