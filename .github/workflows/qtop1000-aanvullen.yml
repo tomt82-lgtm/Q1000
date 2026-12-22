@@ -1,12 +1,6 @@
-name: Q-Top 1000 aanvullen (2025 + 2026)
+name: Q-Top 1000 — handmatig (oude aanvulbron, geen automatische updates)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'qtop1000_aanvullen.py'
-      - '.github/workflows/qtop1000-aanvullen.yml'
-  schedule:
-    - cron: '25 9 * 12 *'
 permissions:
   contents: write
 jobs:
@@ -17,7 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verzamel Q-Top 1000
+      - name: Verzamel Q-Top 1000 (alleen handmatig — niet voor automatische Soundiiz-import)
         env:
           QTOP1000_2026_API_URL: ${{ vars.QTOP1000_2026_API_URL }}
         run: python qtop1000_aanvullen.py
